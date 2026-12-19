@@ -7,7 +7,7 @@ class Solution {
         while(i < j && nums[i] == sorted[i]) i++;
         while(i < j && nums[j] == sorted[j]) j--;
 
-        if(i >= j) return 0;
+        if(i == j) return 0;
         return j-i+1;
 
     }
